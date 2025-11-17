@@ -1,0 +1,157 @@
+/* Give headers black background and a light grey text color with a font. */
+header {
+color: #d3d3d3;
+background-color: black;
+font-family: Didot, serif;
+}
+
+/* Visit counter changes font size */
+.visit {
+color: #d3d3d3;
+background-color: black;
+font-family: Didot, serif;
+font-size: 30px;
+}
+
+/* P elements get a font */
+p {
+font-family: Times, Times New Roman, serif
+}
+
+/* unordered lists get a font */
+ul {
+font-family: Times, Times New Roman, serif
+}
+
+/* Removes space between items */
+.removespace {
+margin: 0px;
+}
+
+/* Floats an item to the left */
+.float-left {
+    float: left;
+    margin-right: 10px;
+}
+
+/* Moves Iframe to next line */
+iframe {
+max-width: 100%;
+height: auto;
+clear: both;
+display: block;
+padding: 5px;
+}
+
+/* Style the navbar */
+#navbar {
+position: sticky;
+top: 0;
+overflow: hidden;
+background-color: black;
+}
+
+/* Navbar links */
+#navbar a {
+float: left;
+display: block;
+color: #d3d3d3;
+text-align: center;
+padding: 14px;
+text-decoration: none;
+}
+
+/* Page content */
+content {
+padding: 16px;
+}
+
+.flex-container {
+display: flex;
+justify-content: space-around; /* Align items with space around them */
+flex-wrap: wrap;
+background: black;
+padding: 10px;
+border: 1px solid #cccccc;
+}
+
+.flex-item {
+color: #d3d3d3;
+font-size: 40px;
+}
+
+.box-ani {
+width: 100px;
+height: 100px;
+background: black;
+animation: fade 5s infinite;
+}
+
+@keyframes fade {
+0%   { opacity: 1; }
+50%  { opacity: 0; }
+100% { opacity: 1; }
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  color: darkblue;
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.spinner {
+width: 80px;
+height: 80px;
+background: #d3d3d3;
+animation: spin 2s linear infinite;
+margin: 20px;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Create the triangle arrow animation */
+.arrow-up {
+width: 0;
+height: 0; 
+border-left: 15px solid transparent;
+border-right: 15px solid transparent;
+border-bottom: 25px solid #000000; /* arrow color */
+animation: pulse-up 1.2s infinite ease-in-out;
+margin: 15px;
+}
+
+@keyframes pulse-up {
+0% {
+transform: translateY(0) scale(1);
+opacity: 1;
+}
+50% {
+transform: translateY(-10px) scale(1.2);
+opacity: 0.7;
+}
+100% {
+transform: translateY(0) scale(1);
+opacity: 1;
+}
+}
+
+.link-ani {
+  color: blue;
+  transition: 0.3s ease;
+}
+
+.link-ani:hover {
+  text-shadow: 0 0 8px lightblue;
+}
