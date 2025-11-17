@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="icon" href="images/favicon.png" type="image/png" sizes="16x16 32x32">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+<div id="navbar">
+<a href="index.html">Home</a>
+<a href="resume.html">Resume</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+<header>
+<h1>Contact &#128222;</h1>
+</header>
+<nav>
+<form action="send_email.php" method="post">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+<br>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required>
+<br>
+<label for="message">Message:</label>
+<textarea id="message" name="message" required></textarea>
+<br>
+<button type="submit">Send</button>
+</form>
+</form>
+</div>
+</main>
+<footer>
+<p>Email me at <a href="mailto:gabew1007@gmail.com">gabew1007@gmail.com</a></p>
+
+<p>Here is my <a href="https://github.com/gwebber2026-cmd">GitHub account</a></p>
+
+<button id="enable">Enable notifications</button>
+
+<button id="getLocation">Get Location</button>
+  
+<p id="result"></p>
+<script>
+const getLocationButton = document.getElementById('getLocation');
+const resultElement = document.getElementById('result');
+    
+getLocationButton.addEventListener('click', () => {
+if ("geolocation" in navigator) {
+navigator.geolocation.getCurrentPosition((position) => {
+const latitude = position.coords.latitude;
+const longitude = position.coords.longitude;
+resultElement.textContent = `Latitude: ${latitude}, Longitude: ${longitude}`;});} else {resultElement.textContent = "Geolocation is not supported by your browser.";}});
+</script>
+</footer>
+
+</body>
+</html>

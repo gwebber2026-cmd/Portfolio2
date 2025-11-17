@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="icon" href="images/favicon.png" type="image/png" sizes="16x16 32x32">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+<div id="navbar">
+<a href="index.html">Home</a>
+<a href="resume.html">Resume</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+<header>
+<div class="flex-container">
+<div class="flex-item">Gabriel Webber</div> 
+<div class="flex-item"><i>Aspiring Software Developer</i></div>
+</div>
+</header>
+<header>
+<h2>Table of Contents &#128196;</h2>
+</header>
+<nav>
+<ul>
+  <li><a href="resume.html">Resume</a></li>
+  <li><a href="projects.html">Projects</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<header>
+<h3 class="removespace">Visit Count:</h3>
+</header>
+<p class="counter visit removespace" id="visitCounter">0</p>
+
+<script>
+if (localStorage.getItem('visitCount')) {
+let visitCount = parseInt(localStorage.getItem('visitCount'), 10);
+visitCount++; localStorage.setItem('visitCount', visitCount);
+document.getElementById('visitCounter').textContent = visitCount;
+} else {localStorage.setItem('visitCount', 1); document.getElementById('visitCounter').textContent = 1;}
+</script>
+
+<main>
+<div class="index-container">
+<img src="images/me.jpg" class="float-left" alt="A photo of me" width="340" height="250">
+<p>I am Gabriel Webber, &amp; I am learning how to code. I made this portfolio using HTML to demonstrate my proficiency with it. I have also learned how to code with Python. I am also learning German as a second language. Welcome to my website!</p>
+</div>
+
+<iframe src="https://www.youtube.com/embed/x7X9w_GIm1s" width="25%" height="30%" frameborder="0" allowfullscreen></iframe>
+
+<canvas id="myCanvas" width="400" height="100"></canvas>
+
+<div class="spinner"></div>
+
+<script>
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+ctx.font = "30px Arial";
+ctx.strokeText("A quick Python lesson", 10, 50);
+</script>
+</main>
+</body>
+</html>
